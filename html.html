@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>IA: Detector de Tipos de Reloj</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- TensorFlow.js + Teachable Machine -->
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@3.21.0/dist/tf.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@teachablemachine/image@0.8.6/dist/teachablemachine-image.min.js"></script>
+</head>
+<body>
+  <main class="app">
+    <header>
+      <h1>IA para detectar tipos de <span class="highlight">reloj</span></h1>
+      <p class="lead">Apunta tu cámara hacia un reloj y la IA intentará identificarlo.</p>
+    </header>
+
+    <section class="grid">
+      <!-- Cámara -->
+      <div class="card">
+        <div class="body">
+          <video id="webcam" autoplay playsinline width="320" height="240"></video>
+          <div id="results" class="results muted">Cargando modelo...</div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Hecho con ❤️ usando <a href="https://www.tensorflow.org/js" target="_blank">TensorFlow.js</a>
+  </footer>
+
+  <script src="Js.js"></script>
+</body>
+</html>
